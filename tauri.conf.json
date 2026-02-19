@@ -1,0 +1,24 @@
+{
+  "productName": "Jarvis App",
+  "tauri": {
+    "allowlist": {
+      "all": true,
+      "dialog": { "all": true },
+      "fs": { "all": true },
+      "shell": { "all": true },
+      "window": { "all": true }
+    },
+    "windows": [
+      {
+        "title": "Jarvis",
+        "width": 1200,
+        "height": 800,
+        "resizable": true,
+        "fullscreen": false
+      }
+    ]
+  },
+  "bundle": {
+    "icon": ["icons/128x128.png"]
+  }
+}
